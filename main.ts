@@ -9,7 +9,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One line, one sentence, 71 characters. Original work, written for this entry.
+// One line, one sentence, 67 characters. Original work, written for this entry.
 // Revision: cut the setup ("an excuse to eat ... and call it") down to the
 // punch — "butter with a spoon and a side-dish alibi" lands faster out loud.
 const LINE =
