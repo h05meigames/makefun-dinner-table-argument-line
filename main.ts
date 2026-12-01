@@ -9,9 +9,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One line, one sentence, 88 characters. Original work, written for this entry.
+// One line, one sentence, 71 characters. Original work, written for this entry.
+// Revision: cut the setup ("an excuse to eat ... and call it") down to the
+// punch — "butter with a spoon and a side-dish alibi" lands faster out loud.
 const LINE =
-  "Mashed potatoes are just an excuse to eat butter with a spoon and call it a side dish.";
+  "Mashed potatoes are just butter with a spoon and a side-dish alibi.";
 
 function outputDir(): string {
   // The grader sandbox provides a writable /output. Locally, fall back to

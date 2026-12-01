@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [The Dinner Table Argument Line](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1) — one sharp, funny sentence arguing an unpopular food opinion, the kind of line that ends a family dinner debate.
 
-> Mashed potatoes are just an excuse to eat butter with a spoon and call it a side dish.
+> Mashed potatoes are just butter with a spoon and a side-dish alibi.
 
 ## Run it
 
